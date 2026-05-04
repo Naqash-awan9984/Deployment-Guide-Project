@@ -1,0 +1,19 @@
+{
+  "page_title": "Deployment Guide Project",
+  "enabled": true,
+  "header_enabled": true,
+  "header_title": "DEPLOYMENT GUIDE PROJECT",
+  "header_subtitle": "Version:1.0.0.",
+  "brand_name": "PAYSYS DEVOPS TEAM",
+  "tagline": "For any issues or assistance with the deployment process, please reach out to the support team",
+  "name": "PAYSYSLABS PVT LTD",
+  "position": "DEVOPS TEAM",
+  "phone": "03120224000",
+  "email": "naqash.awan@paysyslabs.com",
+  "address": "188 1-A, Block II, PECHS, Shahrah-e-Faisal, Karachi, Pakistan",
+  "city": "Karachi, Pakistan",
+  "accent_color": "#f2c200",
+  "dark_color": "#1b1f2a",
+  "background_color": "#ffffff",
+  "copyright_text": "© 2026 Paysys Labs. All Rights Reserved."
+}
